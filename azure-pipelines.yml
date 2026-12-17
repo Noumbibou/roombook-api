@@ -1,7 +1,9 @@
 trigger:
   - main
+
 pool:
-vmImage: ubuntu-latest
+  vmImage: ubuntu-latest
+
 steps:
   - script: echo "Bonjour depuis l'agent $(Agent.Name)"
     displayName: Premier step
