@@ -44,4 +44,4 @@ steps:
     inputs:
       targetPath: $(Build.ArtifactStagingDirectory)
       artifact: app
-#test azure pipelines.yml
+#test azure pipelines.yml version amelioré
