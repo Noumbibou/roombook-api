@@ -1,3 +1,4 @@
+#pipeline ci github actions
 name: CI RoomBook
 
 on:
